@@ -1,0 +1,16 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ booking integrity, recovery, private access, cancellation and persistence (57.026952ms)
+✔ two independent server processes compete for one appointment (197.488212ms)
+✔ worker startup failures and timeouts reject promptly (1974.496537ms)
+✔ booking and cancellation survive actual server-process restarts (646.47358ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3050.715273

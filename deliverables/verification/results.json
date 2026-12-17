@@ -1,0 +1,26 @@
+{
+  "node": "v24.21.0",
+  "runAt": "2026-12-17T06:04:03.868Z",
+  "results": [
+    {
+      "name": "server-tests",
+      "command": "npm test",
+      "exitCode": 0
+    },
+    {
+      "name": "browser-tests",
+      "command": "npm run test:e2e",
+      "exitCode": 0
+    },
+    {
+      "name": "typecheck",
+      "command": "npx tsc --noEmit",
+      "exitCode": 0
+    },
+    {
+      "name": "build",
+      "command": "npm run build",
+      "exitCode": 0
+    }
+  ]
+}

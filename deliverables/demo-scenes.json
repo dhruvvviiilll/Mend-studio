@@ -1,0 +1,44 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "scenes": [
+    {
+      "seconds": 0,
+      "label": "Choose a service and see pricing"
+    },
+    {
+      "seconds": 4.1,
+      "label": "See appointments before contact details"
+    },
+    {
+      "seconds": 8.3,
+      "label": "Review appointment and enter fictional contact details"
+    },
+    {
+      "seconds": 12.3,
+      "label": "Another customer took the slot — useful conflict recovery"
+    },
+    {
+      "seconds": 20.5,
+      "label": "Choose an alternative without re-entering details"
+    },
+    {
+      "seconds": 24.5,
+      "label": "Booking confirmed with an explicit next step"
+    },
+    {
+      "seconds": 36.6,
+      "label": "Reopen the saved private link"
+    },
+    {
+      "seconds": 45,
+      "label": "Cancel the saved booking without a fee"
+    },
+    {
+      "seconds": 49,
+      "label": "Cancelled status persists after reload"
+    }
+  ]
+}

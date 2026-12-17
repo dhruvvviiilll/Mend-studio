@@ -1,0 +1,21 @@
+
+> test:e2e
+> playwright test
+
+
+Running 10 tests using 1 worker
+
+  ✓   1 tests/browser/flow.spec.ts:2:1 › mobile booking persists and cancels (1.4s)
+  ✓   2 tests/browser/flow.spec.ts:30:1 › conflict keeps contact input and offers another slot (1.5s)
+  ✓   3 tests/browser/flow.spec.ts:78:1 › switching dates clears the previous appointment (824ms)
+  ✓   4 tests/browser/flow.spec.ts:95:1 › failed conflict refresh clears stale appointments (1.2s)
+  ✓   5 tests/browser/flow.spec.ts:127:1 › contact validation clears after correcting both fields (1.2s)
+  ✓   6 tests/browser/flow.spec.ts:160:1 › lost booking response retries with the same key and booking (1.3s)
+  ✓   7 tests/browser/flow.spec.ts:184:1 › availability refresh shows pending feedback without claiming no availability (812ms)
+  ✓   8 tests/browser/flow.spec.ts:203:1 › all progress labels fit at 320px (320ms)
+  ✓   9 tests/browser/modal.spec.ts:3:3 › cancel dialog is centered and cancelled footer stays at bottom at 390 (535ms)
+  ✓  10 tests/browser/modal.spec.ts:3:3 › cancel dialog is centered and cancelled footer stays at bottom at 1920 (714ms)
+
+  10 passed (10.2s)
+(node:94423) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

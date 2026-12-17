@@ -1,0 +1,391 @@
+@import "tailwindcss";
+@theme {
+  --color-brand: #3074fe;
+  --color-brand-dark: #1e4fd6;
+  --font-sans: "Geist Variable", Arial, sans-serif;
+}
+@layer components {
+  :root {
+    font-family: "Geist Variable", Arial, sans-serif;
+    color: #202020;
+    background: #fbfbfb;
+    font-synthesis: none;
+    font-size: 14px;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+  }
+  button,
+  input,
+  a {
+    font: inherit;
+  }
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: default;
+    opacity: 0.45;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  button {
+    background: white;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 12px 16px;
+    color: inherit;
+    transition:
+      background 0.18s,
+      border-color 0.18s,
+      box-shadow 0.18s,
+      transform 0.15s;
+  }
+  button:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+  :focus-visible {
+    outline: 3px solid #3074fe;
+    outline-offset: 4px;
+  }
+  h1:focus,
+  h2:focus {
+    outline: none;
+  }
+  main {
+    max-width: 1160px;
+    margin: auto;
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 48px;
+    line-height: 1.13;
+    letter-spacing: -2.6px;
+    @apply font-semibold;
+    margin: 18px 0;
+  }
+  nav {
+    @apply flex;
+    @apply items-center;
+    border-bottom: 1px solid #eee;
+    padding: 20px 28px;
+    gap: 12px;
+  }
+  nav button {
+    padding: 0;
+    border: 0;
+    @apply flex;
+    @apply items-center;
+    gap: 8px;
+    font-size: 10px;
+    white-space: nowrap;
+    background: none;
+  }
+  nav button:disabled {
+    opacity: 0.7;
+  }
+  nav button > span {
+    @apply grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    font-size: 9px;
+    color: #888;
+  }
+  nav button > span.active {
+    background: #eaf1ff;
+    color: #1e4fd6;
+  }
+  nav i {
+    width: 35px;
+    height: 1px;
+    background: #e8e8e8;
+    margin-left: 8px;
+  }
+  .device-scene {
+    height: 158px;
+    background: linear-gradient(150deg, #f5f8ff, #edf3ff);
+    @apply relative;
+    @apply flex;
+    @apply items-center;
+    @apply justify-center;
+    @apply overflow-hidden;
+  }
+  .laptop-scene {
+    background: linear-gradient(150deg, #f8f8fa, #eef1f6);
+  }
+  .orb {
+    @apply absolute;
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #d7e6ff, #eaf2ff00 70%);
+  }
+  .phone {
+    width: 58px;
+    height: 112px;
+    border: 3px solid #303745;
+    border-radius: 13px;
+    transform: rotate(-12deg);
+    background: linear-gradient(145deg, #c8dcff, #5486eb 50%, #a3bcf5);
+    box-shadow:
+      7px 10px 0 #1c28440e,
+      10px 15px 15px #24345d25;
+    @apply relative;
+    @apply grid;
+    place-items: center;
+    color: #fff;
+  }
+  .island {
+    @apply absolute;
+    top: 4px;
+    background: #253046;
+    width: 20px;
+    height: 5px;
+    border-radius: 8px;
+  }
+  .home-bar {
+    @apply absolute;
+    bottom: 5px;
+    background: white;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+  }
+  .phone svg {
+    width: 23px;
+  }
+  .laptop {
+    width: 128px;
+    transform: rotate(-8deg);
+    filter: drop-shadow(7px 12px 7px #27365722);
+  }
+  .laptop-screen {
+    height: 78px;
+    border: 4px solid #3d424e;
+    border-radius: 6px 6px 1px 1px;
+    background: linear-gradient(145deg, #e0e7ff, #8a9fdd);
+    @apply grid;
+    place-items: center;
+    color: white;
+  }
+  .keyboard {
+    height: 9px;
+    background: linear-gradient(#c2c8d3, #8a919f);
+    clip-path: polygon(3% 0, 97% 0, 100% 70%, 95% 100%, 5% 100%, 0 70%);
+    width: 145px;
+    margin-left: -8px;
+  }
+  .spark {
+    @apply absolute;
+    color: #84a8f2;
+  }
+  .spark-one {
+    left: 26%;
+    top: 28%;
+    font-size: 16px;
+  }
+  .spark-two {
+    right: 23%;
+    bottom: 23%;
+    font-size: 13px;
+  }
+  dl {
+    margin: 21px 0;
+  }
+  dl > div {
+    @apply flex;
+    @apply justify-between;
+    gap: 12px;
+    margin: 15px 0;
+    font-size: 10px;
+  }
+  dt {
+    color: #888;
+  }
+  dd {
+    margin: 0;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+  label {
+    display: block;
+    font-size: 12px;
+    margin: 20px 0 9px;
+  }
+  input {
+    display: block;
+    @apply w-full;
+    border: 1px solid #dce0e8;
+    border-radius: 8px;
+    padding: 13px;
+    background: #fff;
+    font-size: 13px;
+  }
+  input[aria-invalid="true"] {
+    border-color: #ba342e;
+  }
+  dialog {
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 30px;
+    max-width: 480px;
+    width: calc(100% - 32px);
+    box-shadow: 0 20px 70px #0002;
+  }
+  dialog::backdrop {
+    background: #17181c55;
+    backdrop-filter: blur(3px);
+  }
+  dialog h2 {
+    font-size: 23px;
+    letter-spacing: -0.8px;
+  }
+  dialog p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 13px;
+  }
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @media (hover: hover) {
+    button:hover:not(:disabled) {
+      border-color: #a9bde9;
+    }
+  }
+  @media (min-width: 1000px) {
+    aside {
+      position: sticky;
+      top: 25px;
+    }
+  }
+  @media (max-width: 800px) {
+    nav {
+      padding: 18px;
+    }
+    nav i {
+      width: 15px;
+    }
+    h1 {
+      font-size: 40px;
+    }
+  }
+  @media (max-width: 640px) {
+    main {
+      padding: 0 18px;
+    }
+    h1 {
+      font-size: 35px;
+      letter-spacing: -1.8px;
+      line-height: 1.15;
+    }
+    nav {
+      padding: 17px 14px;
+      @apply justify-between;
+      gap: 4px;
+    }
+    nav button {
+      font-size: 9px;
+      gap: 5px;
+    }
+    nav i {
+      width: 12px;
+      margin-left: 3px;
+    }
+    .device-scene {
+      height: 130px;
+    }
+    aside {
+      @apply w-full;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+  /* Readable supporting text and comfortable targets. */
+  nav button {
+    min-height: 44px;
+    font-size: 12px;
+  }
+  dt {
+    color: #666;
+  }
+  @media (max-width: 640px) {
+    .device-scene {
+      height: 100%;
+      min-height: 210px;
+    }
+    .laptop {
+      transform: rotate(-8deg) scale(0.65);
+    }
+    .phone {
+      transform: rotate(-12deg) scale(0.85);
+    }
+    nav button {
+      font-size: 10px;
+    }
+  }
+}
+
+@layer components {
+  /* Focused refinement of the incumbent booking experience. */
+  label {
+    font-weight: 600;
+    font-size: 13px;
+  }
+  input {
+    min-height: 50px;
+    font-size: 16px;
+    transition:
+      border-color 150ms,
+      box-shadow 150ms;
+  }
+  input:focus {
+    border-color: #3074fe;
+    box-shadow: 0 0 0 3px #3074fe14;
+  }
+  @media (max-width: 640px) {
+    .device-scene {
+      min-height: 174px;
+    }
+    .phone {
+      transform: rotate(-10deg) scale(0.8);
+    }
+    .laptop {
+      transform: rotate(-8deg) scale(0.58);
+    }
+  }
+}
+@layer components {
+  @media (max-width: 640px) {
+  }
+}
